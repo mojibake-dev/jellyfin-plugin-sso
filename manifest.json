@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "category": "Authentication",
+    "description": "This plugin allows users to sign in through an SSO provider (such as Google, Facebook, or your own provider). This enables one-click signin.\nReview documentation at https://github.com/MaxRink/jellyfin-plugin-sso\n",
+    "guid": "505ce9d1-d916-42fa-86ca-673ef241d7df",
+    "name": "SSO-Auth",
+    "overview": "Authenticate users against an SSO provider.",
+    "owner": "MaxRink",
+    "versions": [
+      {
+        "changelog": "MaxRink's 6.4.0.0 (tag v6.4.0.0, commit 732a73c), built and published by this fork's CI. No changes to the plugin.",
+        "checksum": "59eb452727b8f9c4f3cd9aa21beb2559",
+        "sourceUrl": "https://github.com/mojibake-dev/jellyfin-plugin-sso/releases/download/v6.4.0.0/sso-auth_6.4.0.0.zip",
+        "targetAbi": "12.0.0.0",
+        "timestamp": "2026-12-02T04:00:00Z",
+        "version": "6.4.0.0"
+      }
+    ]
+  }
+]
